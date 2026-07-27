@@ -1,4 +1,4 @@
-# 4WD Robot Simulation using Arduino and L293D (Task 1)
+# 4WD Robot Simulation using Arduino and L293D (Task 2)
 
 This project demonstrates the simulation of controlling 4 DC motors (4WD Robot Chassis) using an Arduino Uno and an L293D Motor Driver on Tinkercad.
 
@@ -38,7 +38,11 @@ The motors on each side are connected in parallel to operate as a 4WD differenti
 ---
 🔗 Live Simulation Link
 You can test and view the interactive Tinkercad project here:
-https://www.tinkercad.com/things/f8nbUlE90Ah-shiny-amur-lahdi?sharecode=xvG7ONIN25ZKfcMj1wtpoXVFSRgc4mATwClYuJrGKsk
+👉 [Tinkercad Simulation Link](https://www.tinkercad.com/things/f8nbUlE90Ah-shiny-amur-lahdi?sharecode=xvG7ONIN25ZKfcMj1wtpoXVFSRgc4mATwClYuJrGKsk)
+
+## 🎥 Simulation Video
+You can watch the full simulation video here:
+👉 [Watch Simulation Video](https://drive.google.com/file/d/1s4bflCMRHkZkZM6OMTa9dtQiBVEWQH01/view?usp=drive_link)
 
 
 ## 💻 Arduino Code
